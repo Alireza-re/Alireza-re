@@ -1,16 +1,30 @@
-## Hi there 👋
+<p align="center">
+  <img src="./banner.png" width="100%" alt="Alireza Rezaei">
+</p>
+👋 Hey, I'm Alireza Rezaei!
 
-<!--
-**Alireza-re/Alireza-re** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Engineering Student | E-Commerce
 
-Here are some ideas to get you started:
+I'm passionate about technology, AI-powered development, and digital innovation. I use AI tools and intelligent agents to build websites, develop software, automate workflows, and create digital experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Areas of Interest
+
+- 🤖 AI Tools, Agents & Prompt Engineering
+- 💻 Python & AI-Assisted Development
+- 🌐 Web Development & WordPress
+- 🎨 UI/UX Design & Branding
+- ⚙️ Automation, APIs & Integrations
+- 💼 E-Commerce & Digital Business
+- 🏥 AI in Healthcare & Smart Systems
+
+🚀 My Vision
+
+Turning ideas into practical digital solutions through technology, creativity, and innovation.
+
+🌱 Always Learning | 💡 Always Creating
+
+🤝 Let's Connect!
+
+Open to collaboration, new ideas, and exciting tech projects!
+
+Build Smart. Think Big. Create Impact.
