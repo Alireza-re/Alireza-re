@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" width="100%" alt="Alireza Rezaei">
+  <img src="./a_sleek_cinematic_3d_rendered_tech_workspace_bann.png" width="100%" alt="Alireza Rezaei Banner">
 </p>
 👋 Hey, I'm Alireza Rezaei!
 
